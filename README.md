@@ -1,3 +1,7 @@
+# Termo DS
+Um clone do [Wordle](https://www.nytimes.com/games/wordle/index.html) e [Term.ooo](term.ooo) em pt-br para o Nintendo DS(i).
+Forkado de [Epicpkmn11/WordleDS](https://github.com/Epicpkmn11/WordleDS).
+
 # Wordle DS
 A clone of [Wordle](https://www.nytimes.com/games/wordle/index.html) for the Nintendo DS(i). The daily word matches the official NY Times version. A sharable text file will be made as `sd:/_nds/WordleDS/Wordle DS/share.txt` on completion or can be accessed as a QR code from the statistics menu.
 
